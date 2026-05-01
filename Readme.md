@@ -11,8 +11,7 @@
 *ParkingHub is the "Google Maps for parking availability", turning fragmented parking information into transparent, systematic parking decisions for urban commuters.*
 
 <br>
-
-<img src="./Poster.jpg" alt="ParkingHub Poster" width="800">
+<img width="2245" height="3179" alt="Parkinghub  Poster" src="https://github.com/user-attachments/assets/cc9bc372-f921-40a9-9ab9-0cd25aa672be" / width="800">
 
 </div>
 
